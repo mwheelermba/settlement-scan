@@ -181,7 +181,7 @@
     "proof_required": null,
     "type": "consumer",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": null,
       "services": null,
@@ -204,7 +204,7 @@
     "proof_required": null,
     "type": "consumer",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": null,
       "services": null,
@@ -230,7 +230,7 @@
     "proof_required": true,
     "type": "housing",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": null,
       "services": null,
@@ -255,7 +255,7 @@
     "proof_required": true,
     "type": "housing",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": null,
       "services": null,
@@ -280,7 +280,7 @@
     "proof_required": true,
     "type": "vehicle",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": null,
       "services": null,
@@ -310,7 +310,7 @@
     "proof_required": true,
     "type": "consumer",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": null,
       "services": null,
@@ -336,7 +336,7 @@
     "proof_required": true,
     "type": "vehicle",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": null,
       "services": null,
@@ -366,7 +366,7 @@
     "proof_required": null,
     "type": "health",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": null,
       "services": null,
@@ -389,7 +389,7 @@
     "proof_required": null,
     "type": "consumer",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": [
         "CA"
@@ -417,7 +417,7 @@
     "proof_required": false,
     "type": "consumer",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": [
         "WA"
@@ -442,7 +442,7 @@
     "proof_required": true,
     "type": "vehicle",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": null,
       "services": null,
@@ -472,7 +472,7 @@
     "proof_required": false,
     "type": "housing",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": null,
       "services": null,
@@ -498,7 +498,7 @@
     "proof_required": true,
     "type": "housing",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": null,
       "services": null,
@@ -523,7 +523,7 @@
     "proof_required": true,
     "type": "consumer",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": null,
       "services": null,
@@ -548,7 +548,7 @@
     "proof_required": true,
     "type": "consumer",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": [
         "CA",
@@ -579,7 +579,7 @@
     "proof_required": true,
     "type": "health",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": [
         "CA"
@@ -606,7 +606,7 @@
     "proof_required": true,
     "type": "consumer",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": [
         "KY"
@@ -634,7 +634,7 @@
     "proof_required": true,
     "type": "vehicle",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": null,
       "services": null,
@@ -667,7 +667,7 @@
     "proof_required": null,
     "type": "consumer",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": null,
       "services": null,
@@ -690,7 +690,7 @@
     "proof_required": true,
     "type": "vehicle",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": null,
       "services": null,
@@ -723,7 +723,7 @@
     "proof_required": false,
     "type": "vehicle",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": null,
       "services": null,
@@ -749,7 +749,7 @@
     "proof_required": true,
     "type": "vehicle",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": null,
       "services": null,
@@ -779,7 +779,7 @@
     "proof_required": true,
     "type": "vehicle",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": null,
       "services": null,
@@ -815,7 +815,7 @@
     "proof_required": true,
     "type": "vehicle",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": null,
       "services": null,
@@ -847,7 +847,7 @@
     "proof_required": false,
     "type": "consumer",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": [
         "CA"
@@ -10378,8 +10378,8 @@
     "estimated_payout": "Up to $55,000",
     "proof_required": true,
     "type": "consumer",
-    "active": true,
-    "last_verified": "2026-12-13",
+    "active": false,
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": null,
       "services": [
@@ -15068,7 +15068,7 @@
     "proof_required": true,
     "type": "housing",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": null,
       "services": null,
@@ -16520,7 +16520,7 @@
     "proof_required": false,
     "type": "health",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": null,
       "services": null,
@@ -17044,8 +17044,8 @@
     "estimated_payout": "Varies",
     "proof_required": true,
     "type": "health",
-    "active": true,
-    "last_verified": "2026-12-13",
+    "active": false,
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": null,
       "services": null,
@@ -17408,7 +17408,7 @@
     "proof_required": false,
     "type": "consumer",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": null,
       "services": null,
@@ -18029,7 +18029,7 @@
     "proof_required": null,
     "type": "consumer",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": null,
       "services": null,
@@ -18414,7 +18414,7 @@
     "proof_required": false,
     "type": "financial",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": null,
       "services": null,
@@ -18958,7 +18958,7 @@
     "proof_required": false,
     "type": "data_breach",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": null,
       "services": null,
@@ -18984,7 +18984,7 @@
     "proof_required": false,
     "type": "consumer",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": null,
       "services": null,
@@ -19009,8 +19009,8 @@
     "estimated_payout": "Varies",
     "proof_required": false,
     "type": "consumer",
-    "active": true,
-    "last_verified": "2026-12-13",
+    "active": false,
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": null,
       "services": null,
@@ -19035,8 +19035,8 @@
     "estimated_payout": "Up to $250",
     "proof_required": false,
     "type": "housing",
-    "active": true,
-    "last_verified": "2026-12-13",
+    "active": false,
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": null,
       "services": null,
@@ -19483,7 +19483,7 @@
     "proof_required": true,
     "type": "vehicle",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": [
         "CO"
@@ -19508,7 +19508,7 @@
     "proof_required": false,
     "type": "data_breach",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": null,
       "services": null,
@@ -19531,7 +19531,7 @@
     "proof_required": false,
     "type": "data_breach",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": null,
       "services": null,
@@ -19554,7 +19554,7 @@
     "proof_required": false,
     "type": "data_breach",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": null,
       "services": null,
@@ -19577,7 +19577,7 @@
     "proof_required": false,
     "type": "data_breach",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": null,
       "services": null,
@@ -20107,7 +20107,7 @@
     "proof_required": false,
     "type": "consumer",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": null,
       "services": null,
@@ -20133,7 +20133,7 @@
     "proof_required": false,
     "type": "data_breach",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": null,
       "services": null,
@@ -20156,7 +20156,7 @@
     "proof_required": false,
     "type": "consumer",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": null,
       "services": [
@@ -20181,7 +20181,7 @@
     "proof_required": null,
     "type": "consumer",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": null,
       "services": null,
@@ -20204,7 +20204,7 @@
     "proof_required": false,
     "type": "data_breach",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": null,
       "services": null,
@@ -20227,7 +20227,7 @@
     "proof_required": false,
     "type": "data_breach",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": null,
       "services": null,
@@ -20253,7 +20253,7 @@
     "proof_required": false,
     "type": "data_breach",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": null,
       "services": null,
@@ -20275,8 +20275,8 @@
     "estimated_payout": "$45 - $4,000",
     "proof_required": false,
     "type": "data_breach",
-    "active": true,
-    "last_verified": "2026-12-13",
+    "active": false,
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": null,
       "services": null,
@@ -20618,7 +20618,7 @@
     "proof_required": false,
     "type": "consumer",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": null,
       "services": null,
@@ -20644,7 +20644,7 @@
     "proof_required": false,
     "type": "health",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": null,
       "services": null,
@@ -20667,7 +20667,7 @@
     "proof_required": false,
     "type": "data_breach",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": [
         "AZ"
@@ -20692,7 +20692,7 @@
     "proof_required": false,
     "type": "consumer",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": null,
       "services": null,
@@ -20715,7 +20715,7 @@
     "proof_required": false,
     "type": "data_breach",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": null,
       "services": null,
@@ -20738,7 +20738,7 @@
     "proof_required": false,
     "type": "data_breach",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": null,
       "services": null,
@@ -20764,7 +20764,7 @@
     "proof_required": false,
     "type": "consumer",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": [
         "MA"
@@ -20791,8 +20791,8 @@
     "estimated_payout": "Varies",
     "proof_required": true,
     "type": "housing",
-    "active": true,
-    "last_verified": "2026-12-13",
+    "active": false,
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": null,
       "services": null,
@@ -21045,7 +21045,7 @@
     "proof_required": false,
     "type": "vehicle",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": null,
       "services": null,
@@ -21076,7 +21076,7 @@
     "proof_required": true,
     "type": "consumer",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": null,
       "services": null,
@@ -21102,7 +21102,7 @@
     "proof_required": false,
     "type": "consumer",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": [
         "FL"
@@ -21130,7 +21130,7 @@
     "proof_required": false,
     "type": "data_breach",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": [
         "WA"
@@ -21155,7 +21155,7 @@
     "proof_required": false,
     "type": "consumer",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": [
         "NV"
@@ -21183,7 +21183,7 @@
     "proof_required": false,
     "type": "data_breach",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": null,
       "services": null,
@@ -21206,7 +21206,7 @@
     "proof_required": false,
     "type": "employment",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": null,
       "services": null,
@@ -21228,8 +21228,8 @@
     "estimated_payout": "Varies",
     "proof_required": null,
     "type": "consumer",
-    "active": true,
-    "last_verified": "2026-12-13",
+    "active": false,
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": [
         "WA"
@@ -21280,7 +21280,7 @@
     "proof_required": false,
     "type": "data_breach",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": null,
       "services": null,
@@ -21542,7 +21542,7 @@
     "proof_required": false,
     "type": "data_breach",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": null,
       "services": null,
@@ -21565,7 +21565,7 @@
     "proof_required": false,
     "type": "data_breach",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": null,
       "services": null,
@@ -21588,7 +21588,7 @@
     "proof_required": false,
     "type": "data_breach",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": null,
       "services": null,
@@ -21611,7 +21611,7 @@
     "proof_required": true,
     "type": "vehicle",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": null,
       "services": null,
@@ -21643,7 +21643,7 @@
     "proof_required": false,
     "type": "data_breach",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": null,
       "services": null,
@@ -21666,7 +21666,7 @@
     "proof_required": false,
     "type": "data_breach",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": null,
       "services": null,
@@ -21689,7 +21689,7 @@
     "proof_required": false,
     "type": "data_breach",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": null,
       "services": null,
@@ -21712,7 +21712,7 @@
     "proof_required": false,
     "type": "health",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": null,
       "services": null,
@@ -21738,7 +21738,7 @@
     "proof_required": false,
     "type": "data_breach",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": null,
       "services": null,
@@ -21761,7 +21761,7 @@
     "proof_required": false,
     "type": "consumer",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": null,
       "services": null,
@@ -21784,7 +21784,7 @@
     "proof_required": null,
     "type": "consumer",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": null,
       "services": null,
@@ -21807,7 +21807,7 @@
     "proof_required": false,
     "type": "consumer",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": [
         "CA"
@@ -21835,7 +21835,7 @@
     "proof_required": false,
     "type": "data_breach",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": null,
       "services": null,
@@ -21858,7 +21858,7 @@
     "proof_required": false,
     "type": "data_breach",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": null,
       "services": null,
@@ -21884,7 +21884,7 @@
     "proof_required": false,
     "type": "consumer",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": null,
       "services": null,
@@ -21909,8 +21909,8 @@
     "estimated_payout": "$229.33",
     "proof_required": null,
     "type": "consumer",
-    "active": true,
-    "last_verified": "2026-12-13",
+    "active": false,
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": null,
       "services": null,
@@ -21935,8 +21935,8 @@
     "estimated_payout": "Varies",
     "proof_required": false,
     "type": "consumer",
-    "active": true,
-    "last_verified": "2026-12-13",
+    "active": false,
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": [
         "WA"
@@ -22152,7 +22152,7 @@
     "proof_required": null,
     "type": "consumer",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": null,
       "services": null,
@@ -22178,7 +22178,7 @@
     "proof_required": false,
     "type": "health",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": null,
       "services": null,
@@ -22204,7 +22204,7 @@
     "proof_required": false,
     "type": "consumer",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": [
         "CA"
@@ -22232,7 +22232,7 @@
     "proof_required": true,
     "type": "consumer",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": [
         "AZ"
@@ -22260,7 +22260,7 @@
     "proof_required": false,
     "type": "data_breach",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": null,
       "services": null,
@@ -22283,7 +22283,7 @@
     "proof_required": false,
     "type": "data_breach",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": null,
       "services": null,
@@ -22306,7 +22306,7 @@
     "proof_required": false,
     "type": "consumer",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": null,
       "services": null,
@@ -22329,7 +22329,7 @@
     "proof_required": false,
     "type": "data_breach",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": null,
       "services": null,
@@ -22355,7 +22355,7 @@
     "proof_required": false,
     "type": "data_breach",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": null,
       "services": null,
@@ -22378,7 +22378,7 @@
     "proof_required": false,
     "type": "health",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": null,
       "services": null,
@@ -22404,7 +22404,7 @@
     "proof_required": false,
     "type": "data_breach",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": null,
       "services": null,
@@ -22427,7 +22427,7 @@
     "proof_required": false,
     "type": "consumer",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": null,
       "services": null,
@@ -22453,7 +22453,7 @@
     "proof_required": false,
     "type": "data_breach",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": null,
       "services": null,
@@ -22475,8 +22475,8 @@
     "estimated_payout": "Varies",
     "proof_required": null,
     "type": "financial",
-    "active": true,
-    "last_verified": "2026-12-13",
+    "active": false,
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": null,
       "services": null,
@@ -22501,8 +22501,8 @@
     "estimated_payout": "Varies",
     "proof_required": false,
     "type": "financial",
-    "active": true,
-    "last_verified": "2026-12-13",
+    "active": false,
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": null,
       "services": null,
@@ -22633,7 +22633,7 @@
     "proof_required": false,
     "type": "consumer",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": null,
       "services": null,
@@ -22656,7 +22656,7 @@
     "proof_required": false,
     "type": "consumer",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": [
         "CA"
@@ -22684,7 +22684,7 @@
     "proof_required": false,
     "type": "consumer",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": [
         "CA"
@@ -22709,7 +22709,7 @@
     "proof_required": false,
     "type": "data_breach",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": null,
       "services": null,
@@ -22732,7 +22732,7 @@
     "proof_required": false,
     "type": "data_breach",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": [
         "NY"
@@ -22757,7 +22757,7 @@
     "proof_required": false,
     "type": "data_breach",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": null,
       "services": null,
@@ -22780,7 +22780,7 @@
     "proof_required": false,
     "type": "data_breach",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": null,
       "services": null,
@@ -22803,7 +22803,7 @@
     "proof_required": false,
     "type": "housing",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": [
         "CO"
@@ -22831,7 +22831,7 @@
     "proof_required": false,
     "type": "data_breach",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": null,
       "services": null,
@@ -22854,7 +22854,7 @@
     "proof_required": false,
     "type": "data_breach",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": null,
       "services": null,
@@ -22877,7 +22877,7 @@
     "proof_required": false,
     "type": "health",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": [
         "MO"
@@ -22905,7 +22905,7 @@
     "proof_required": false,
     "type": "vehicle",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": null,
       "services": null,
@@ -22935,7 +22935,7 @@
     "proof_required": false,
     "type": "consumer",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": [
         "IL"
@@ -22963,7 +22963,7 @@
     "proof_required": false,
     "type": "consumer",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": [
         "WA"
@@ -22991,7 +22991,7 @@
     "proof_required": null,
     "type": "vehicle",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": null,
       "services": null,
@@ -23014,7 +23014,7 @@
     "proof_required": null,
     "type": "consumer",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": null,
       "services": null,
@@ -23039,8 +23039,8 @@
     "estimated_payout": "Varies",
     "proof_required": null,
     "type": "consumer",
-    "active": true,
-    "last_verified": "2026-12-13",
+    "active": false,
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": [
         "WA"
@@ -23145,7 +23145,7 @@
     "proof_required": false,
     "type": "financial",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": [
         "LA"
@@ -23170,7 +23170,7 @@
     "proof_required": false,
     "type": "data_breach",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": null,
       "services": null,
@@ -23193,7 +23193,7 @@
     "proof_required": false,
     "type": "data_breach",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": null,
       "services": null,
@@ -23219,7 +23219,7 @@
     "proof_required": false,
     "type": "data_breach",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": null,
       "services": null,
@@ -23242,7 +23242,7 @@
     "proof_required": false,
     "type": "data_breach",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": null,
       "services": null,
@@ -23265,7 +23265,7 @@
     "proof_required": false,
     "type": "data_breach",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": null,
       "services": null,
@@ -23288,7 +23288,7 @@
     "proof_required": false,
     "type": "data_breach",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": null,
       "services": null,
@@ -23311,7 +23311,7 @@
     "proof_required": false,
     "type": "data_breach",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": null,
       "services": null,
@@ -23334,7 +23334,7 @@
     "proof_required": false,
     "type": "data_breach",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": null,
       "services": null,
@@ -23357,7 +23357,7 @@
     "proof_required": false,
     "type": "data_breach",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": null,
       "services": null,
@@ -23380,7 +23380,7 @@
     "proof_required": false,
     "type": "data_breach",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": null,
       "services": null,
@@ -23406,7 +23406,7 @@
     "proof_required": null,
     "type": "consumer",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": [
         "WA"
@@ -23434,7 +23434,7 @@
     "proof_required": false,
     "type": "health",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": null,
       "services": null,
@@ -23460,7 +23460,7 @@
     "proof_required": false,
     "type": "data_breach",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": null,
       "services": null,
@@ -23483,7 +23483,7 @@
     "proof_required": false,
     "type": "data_breach",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": null,
       "services": null,
@@ -23506,7 +23506,7 @@
     "proof_required": false,
     "type": "consumer",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": [
         "CA",
@@ -23535,8 +23535,8 @@
     "estimated_payout": "$50 - $3,075",
     "proof_required": false,
     "type": "data_breach",
-    "active": true,
-    "last_verified": "2026-12-13",
+    "active": false,
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": null,
       "services": null,
@@ -23585,7 +23585,7 @@
     "proof_required": true,
     "type": "consumer",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": [
         "TX"
@@ -23613,7 +23613,7 @@
     "proof_required": false,
     "type": "data_breach",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": null,
       "services": null,
@@ -23636,7 +23636,7 @@
     "proof_required": false,
     "type": "data_breach",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": null,
       "services": null,
@@ -23659,7 +23659,7 @@
     "proof_required": false,
     "type": "data_breach",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": null,
       "services": null,
@@ -23682,7 +23682,7 @@
     "proof_required": false,
     "type": "employment",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": null,
       "services": [
@@ -23710,7 +23710,7 @@
     "proof_required": false,
     "type": "data_breach",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": null,
       "services": null,
@@ -23733,7 +23733,7 @@
     "proof_required": false,
     "type": "consumer",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": [
         "CA"
@@ -23761,7 +23761,7 @@
     "proof_required": false,
     "type": "health",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": [
         "MO"
@@ -23789,7 +23789,7 @@
     "proof_required": null,
     "type": "health",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": null,
       "services": null,
@@ -23911,7 +23911,7 @@
     "proof_required": true,
     "type": "vehicle",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": null,
       "services": null,
@@ -23943,7 +23943,7 @@
     "proof_required": false,
     "type": "consumer",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": null,
       "services": null,
@@ -23966,7 +23966,7 @@
     "proof_required": true,
     "type": "consumer",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": null,
       "services": null,
@@ -23992,7 +23992,7 @@
     "proof_required": null,
     "type": "employment",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": [
         "NY"
@@ -24022,7 +24022,7 @@
     "proof_required": false,
     "type": "data_breach",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": null,
       "services": null,
@@ -24045,7 +24045,7 @@
     "proof_required": false,
     "type": "consumer",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": null,
       "services": null,
@@ -24071,7 +24071,7 @@
     "proof_required": false,
     "type": "consumer",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": null,
       "services": null,
@@ -24097,7 +24097,7 @@
     "proof_required": false,
     "type": "data_breach",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": [
         "MI"
@@ -24122,7 +24122,7 @@
     "proof_required": null,
     "type": "financial",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": null,
       "services": null,
@@ -24148,7 +24148,7 @@
     "proof_required": false,
     "type": "data_breach",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": null,
       "services": null,
@@ -24174,7 +24174,7 @@
     "proof_required": null,
     "type": "health",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": [
         "WA"
@@ -24202,7 +24202,7 @@
     "proof_required": false,
     "type": "data_breach",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": null,
       "services": null,
@@ -24225,7 +24225,7 @@
     "proof_required": true,
     "type": "vehicle",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": null,
       "services": null,
@@ -24253,7 +24253,7 @@
     "proof_required": true,
     "type": "vehicle",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": null,
       "services": null,
@@ -24283,7 +24283,7 @@
     "proof_required": false,
     "type": "housing",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": [
         "TX"
@@ -24308,7 +24308,7 @@
     "proof_required": false,
     "type": "consumer",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": null,
       "services": null,
@@ -24334,7 +24334,7 @@
     "proof_required": false,
     "type": "consumer",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": [
         "NY",
@@ -24363,7 +24363,7 @@
     "proof_required": false,
     "type": "consumer",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": null,
       "services": null,
@@ -24389,7 +24389,7 @@
     "proof_required": false,
     "type": "data_breach",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": null,
       "services": null,
@@ -24412,7 +24412,7 @@
     "proof_required": false,
     "type": "consumer",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": null,
       "services": null,
@@ -24438,7 +24438,7 @@
     "proof_required": false,
     "type": "data_breach",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": null,
       "services": null,
@@ -24461,7 +24461,7 @@
     "proof_required": false,
     "type": "data_breach",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": null,
       "services": null,
@@ -24484,7 +24484,7 @@
     "proof_required": false,
     "type": "consumer",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": [
         "AL",
@@ -24517,7 +24517,7 @@
     "proof_required": false,
     "type": "employment",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": [
         "NY"
@@ -24545,7 +24545,7 @@
     "proof_required": null,
     "type": "consumer",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": [
         "WA"
@@ -24573,7 +24573,7 @@
     "proof_required": false,
     "type": "data_breach",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": null,
       "services": null,
@@ -24596,7 +24596,7 @@
     "proof_required": false,
     "type": "housing",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": [
         "FL"
@@ -24621,7 +24621,7 @@
     "proof_required": null,
     "type": "consumer",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": null,
       "services": null,
@@ -24644,7 +24644,7 @@
     "proof_required": null,
     "type": "consumer",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": [
         "IL"
@@ -24672,7 +24672,7 @@
     "proof_required": false,
     "type": "data_breach",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": null,
       "services": null,
@@ -24695,7 +24695,7 @@
     "proof_required": null,
     "type": "employment",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": null,
       "services": null,
@@ -24721,7 +24721,7 @@
     "proof_required": null,
     "type": "employment",
     "active": true,
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": [
         "CA"
@@ -24748,8 +24748,8 @@
     "estimated_payout": "$75 - $4,450",
     "proof_required": false,
     "type": "data_breach",
-    "active": true,
-    "last_verified": "2026-12-13",
+    "active": false,
+    "last_verified": "2026-12-20",
     "criteria": {
       "states": null,
       "services": null,
@@ -24757,6 +24757,379 @@
       "vehicles": null,
       "breach_name": "National Bath Systems",
       "date_range": null,
+      "qualifying_questions": []
+    }
+  },
+  {
+    "id": "tec-power-grout-2027",
+    "title": "TEC Power Grout Class Action Settlement",
+    "defendant": "TEC Power Grout",
+    "description": "You may be included in this settlement if you bought or installed TEC Power Grout manufactured on or before December 2, 2024 for your home between December 1, 2016 and the present.",
+    "deadline": "2027-04-29",
+    "claim_url": "https://www.powergroutsettlement.com/",
+    "source_url": "https://www.classaction.org/settlements#tec-power-grout",
+    "estimated_payout": "Varies",
+    "proof_required": true,
+    "type": "consumer",
+    "active": true,
+    "last_verified": "2026-12-20",
+    "criteria": {
+      "states": null,
+      "services": null,
+      "products": null,
+      "vehicles": null,
+      "breach_name": null,
+      "date_range": null,
+      "qualifying_questions": []
+    }
+  },
+  {
+    "id": "mindgeek-websites-2027",
+    "title": "MindGeek Websites Class Action Settlement",
+    "defendant": "MindGeek Websites",
+    "description": "You may be included in this settlement if, between February 12, 2011 and December 6, 2024, you were under the age of 18 and were depicted in a video or image involving sexually explicit conduct on one or more of the MindGeek websites.",
+    "deadline": "2027-04-05",
+    "claim_url": "https://mindgeekclassactionlitigation.com/",
+    "source_url": "https://www.classaction.org/settlements#mindgeek-websites",
+    "estimated_payout": "Varies",
+    "proof_required": false,
+    "type": "consumer",
+    "active": true,
+    "last_verified": "2026-12-20",
+    "criteria": {
+      "states": null,
+      "services": null,
+      "products": null,
+      "vehicles": null,
+      "breach_name": null,
+      "date_range": {
+        "after": "2011-02-12",
+        "before": "2024-12-06"
+      },
+      "qualifying_questions": []
+    }
+  },
+  {
+    "id": "bigelow-tea-new-york-2027",
+    "title": "Bigelow Tea (New York) Class Action Settlement",
+    "defendant": "Bigelow Tea (New York)",
+    "description": "You may be included in this settlement if you bought certain Bigelow Tea products in New York between February 20, 2020 to August 5, 2021.",
+    "deadline": "2027-03-29",
+    "claim_url": "https://www.nyteaclassaction.com/",
+    "source_url": "https://www.classaction.org/settlements#bigelow-tea-new-york",
+    "estimated_payout": "Up to $20",
+    "proof_required": false,
+    "type": "consumer",
+    "active": true,
+    "last_verified": "2026-12-20",
+    "criteria": {
+      "states": [
+        "NY"
+      ],
+      "services": null,
+      "products": null,
+      "vehicles": null,
+      "breach_name": null,
+      "date_range": null,
+      "qualifying_questions": []
+    }
+  },
+  {
+    "id": "turtle-island-foods-tofurky-2027",
+    "title": "Turtle Island Foods - Tofurky Class Action Settlement",
+    "defendant": "Turtle Island Foods",
+    "description": "You may be covered by this settlement if you bought certain Tofurky brand products between January 1, 2020 and November 12, 2026.",
+    "deadline": "2027-03-12",
+    "claim_url": "https://www.turtleislandfoodssettlement.com/",
+    "source_url": "https://www.classaction.org/settlements#turtle-island-foods-tofurky",
+    "estimated_payout": "Up to $50",
+    "proof_required": false,
+    "type": "consumer",
+    "active": true,
+    "last_verified": "2026-12-20",
+    "criteria": {
+      "states": null,
+      "services": null,
+      "products": null,
+      "vehicles": null,
+      "breach_name": null,
+      "date_range": {
+        "after": "2020-01-01",
+        "before": "2026-11-12"
+      },
+      "qualifying_questions": []
+    }
+  },
+  {
+    "id": "baltimore-medical-system-data-breach-2027",
+    "title": "Baltimore Medical System - Data Breach Class Action Settlement",
+    "defendant": "Baltimore Medical System",
+    "description": "You may be covered by this settlement if your personal information may have been affected by the September 2025 Baltimore Medical System data breach.",
+    "deadline": "2027-02-11",
+    "claim_url": "https://bmsdataincidentsettlement.com/",
+    "source_url": "https://www.classaction.org/settlements#baltimore-medical-system-data-breach",
+    "estimated_payout": "Up to $2,000",
+    "proof_required": true,
+    "type": "data_breach",
+    "active": true,
+    "last_verified": "2026-12-20",
+    "criteria": {
+      "states": null,
+      "services": null,
+      "products": null,
+      "vehicles": null,
+      "breach_name": "Baltimore Medical System",
+      "date_range": null,
+      "qualifying_questions": []
+    }
+  },
+  {
+    "id": "north-memorial-health-data-privacy-2027",
+    "title": "North Memorial Health - Data Privacy Class Action Settlement",
+    "defendant": "North Memorial Health",
+    "description": "You may be included in this settlement if you have or had a North Memorial Mychart account and logged in at least once between January 1, 2017 and April 22, 2026.",
+    "deadline": "2027-02-10",
+    "claim_url": "https://northmemorialsettlement.com/",
+    "source_url": "https://www.classaction.org/settlements#north-memorial-health-data-privacy",
+    "estimated_payout": "$21",
+    "proof_required": false,
+    "type": "health",
+    "active": true,
+    "last_verified": "2026-12-20",
+    "criteria": {
+      "states": null,
+      "services": null,
+      "products": null,
+      "vehicles": null,
+      "breach_name": null,
+      "date_range": {
+        "after": "2017-01-01",
+        "before": "2026-04-22"
+      },
+      "qualifying_questions": []
+    }
+  },
+  {
+    "id": "millcreek-pediatrics-data-breach-2027",
+    "title": "Millcreek Pediatrics - Data Breach Class Action Settlement",
+    "defendant": "Millcreek Pediatrics",
+    "description": "You may be included in this settlement if your private information was compromised in the February 2025 Millcreek Pediatrics data breach.",
+    "deadline": "2027-02-08",
+    "claim_url": "https://millcreekdatasettlement.com/",
+    "source_url": "https://www.classaction.org/settlements#millcreek-pediatrics-data-breach",
+    "estimated_payout": "$50 - $5,000",
+    "proof_required": false,
+    "type": "data_breach",
+    "active": true,
+    "last_verified": "2026-12-20",
+    "criteria": {
+      "states": null,
+      "services": null,
+      "products": null,
+      "vehicles": null,
+      "breach_name": "Millcreek Pediatrics",
+      "date_range": null,
+      "qualifying_questions": []
+    }
+  },
+  {
+    "id": "designed-receivable-solutions-data-breach-2027",
+    "title": "Designed Receivable Solutions - Data Breach Class Action Settlement",
+    "defendant": "Designed Receivable Solutions",
+    "description": "You may be included in this settlement if your personal information was potentially accessible in the January 2024 Designed Receivable Solutions data breach.",
+    "deadline": "2027-02-08",
+    "claim_url": "https://designedreceivablesettlement.com/",
+    "source_url": "https://www.classaction.org/settlements#designed-receivable-solutions-data-breach",
+    "estimated_payout": "$50 - $2,700",
+    "proof_required": false,
+    "type": "data_breach",
+    "active": true,
+    "last_verified": "2026-12-20",
+    "criteria": {
+      "states": null,
+      "services": null,
+      "products": null,
+      "vehicles": null,
+      "breach_name": "Designed Receivable Solutions",
+      "date_range": null,
+      "qualifying_questions": []
+    }
+  },
+  {
+    "id": "central-falls-detention-facility-corporation-data-breach-2027",
+    "title": "Central Falls Detention Facility Corporation - Data Breach Class Action Settlement",
+    "defendant": "Central Falls Detention Facility Corporation",
+    "description": "You may be covered by this settlement if your personal information was exposed in the November 2023 Central Falls Detention Facility Corporation data breach.",
+    "deadline": "2027-02-05",
+    "claim_url": "https://www.detentionfacilitysettlement.com/",
+    "source_url": "https://www.classaction.org/settlements#central-falls-detention-facility-corporation-data-breach",
+    "estimated_payout": "$20 - $5,000",
+    "proof_required": false,
+    "type": "data_breach",
+    "active": true,
+    "last_verified": "2026-12-20",
+    "criteria": {
+      "states": null,
+      "services": null,
+      "products": null,
+      "vehicles": null,
+      "breach_name": "Central Falls Detention Facility Corporation",
+      "date_range": null,
+      "qualifying_questions": []
+    }
+  },
+  {
+    "id": "the-visiting-nurse-association-of-texas-data-breach-2027",
+    "title": "The Visiting Nurse Association of Texas - Data Breach Class Action Settlement",
+    "defendant": "The Visiting Nurse Association of Texas",
+    "description": "You may be included in this settlement if your personal information was exposed in the July 2025 data breach affecting The Visiting Nurse Association of Texas.",
+    "deadline": "2027-02-01",
+    "claim_url": "https://www.vnaoftexasdatasettlement.com/",
+    "source_url": "https://www.classaction.org/settlements#the-visiting-nurse-association-of-texas-data-breach",
+    "estimated_payout": "$50 - $4,000",
+    "proof_required": false,
+    "type": "data_breach",
+    "active": true,
+    "last_verified": "2026-12-20",
+    "criteria": {
+      "states": [
+        "TX"
+      ],
+      "services": null,
+      "products": null,
+      "vehicles": null,
+      "breach_name": "Visiting Nurse Association of Texas",
+      "date_range": null,
+      "qualifying_questions": []
+    }
+  },
+  {
+    "id": "mosquito-squad-unwanted-calls-2027",
+    "title": "Mosquito Squad - Unwanted Calls Class Action Settlement",
+    "defendant": "Mosquito Squad",
+    "description": "If you received a prerecorded voicemail regarding Mosquito Squad’s services on either your cellular phone or residential landline from April 1, 2019 to November 5, 2026, you may be covered by this settlement.",
+    "deadline": "2027-01-27",
+    "claim_url": "https://mosquitosquadtcpasettlement.com/",
+    "source_url": "https://www.classaction.org/settlements#mosquito-squad-unwanted-calls",
+    "estimated_payout": "Up to $3,000",
+    "proof_required": false,
+    "type": "consumer",
+    "active": true,
+    "last_verified": "2026-12-20",
+    "criteria": {
+      "states": null,
+      "services": null,
+      "products": null,
+      "vehicles": null,
+      "breach_name": null,
+      "date_range": null,
+      "qualifying_questions": []
+    }
+  },
+  {
+    "id": "disa-global-solutions-data-breach-2027",
+    "title": "DISA Global Solutions - Data Breach Class Action Settlement",
+    "defendant": "DISA Global Solutions",
+    "description": "This settlement covers those who were potentially impacted by the data breach that affected DISA Global Solutions between February 9, 2024 and April 22, 2024.",
+    "deadline": "2027-01-25",
+    "claim_url": "https://www.disasettlement.com/",
+    "source_url": "https://www.classaction.org/settlements#disa-global-solutions-data-breach",
+    "estimated_payout": "Up to $2,500+",
+    "proof_required": false,
+    "type": "data_breach",
+    "active": true,
+    "last_verified": "2026-12-20",
+    "criteria": {
+      "states": null,
+      "services": null,
+      "products": null,
+      "vehicles": null,
+      "breach_name": "DISA Global Solutions",
+      "date_range": {
+        "after": "2024-02-09",
+        "before": "2024-04-22"
+      },
+      "qualifying_questions": []
+    }
+  },
+  {
+    "id": "surge-labs-wages-2027",
+    "title": "Surge Labs - Wages Class Action Settlement",
+    "defendant": "Surge Labs",
+    "description": "You may be included in this settlement if you worked for Surge Labs as a data annotator, were classified as an independent contractor and resided in California.",
+    "deadline": "2027-01-23",
+    "claim_url": "https://cavalierdatechsettlement.com/",
+    "source_url": "https://www.classaction.org/settlements#surge-labs-wages",
+    "estimated_payout": "Varies",
+    "proof_required": null,
+    "type": "employment",
+    "active": true,
+    "last_verified": "2026-12-20",
+    "criteria": {
+      "states": [
+        "CA"
+      ],
+      "services": null,
+      "products": null,
+      "vehicles": null,
+      "breach_name": null,
+      "date_range": null,
+      "qualifying_questions": []
+    }
+  },
+  {
+    "id": "providence-medical-group-spine-surgeries-washington-2027",
+    "title": "Providence Medical Group - Spine Surgeries (Washington) Class Action Settlement",
+    "defendant": "Providence Medical Group",
+    "description": "You may be included in this settlement if you had spine surgery under general anesthesia by Dr. Jason Dreyer or Dr. Daniel Elskens at Providence St. Mary Medical Center between December 1, 2012 and December 31, 2018.",
+    "deadline": "2027-01-21",
+    "claim_url": "https://providencespinesettlement.com/",
+    "source_url": "https://www.classaction.org/settlements#providence-medical-group-spine-surgeries-washington",
+    "estimated_payout": "$2,000 - $750,000",
+    "proof_required": false,
+    "type": "health",
+    "active": true,
+    "last_verified": "2026-12-20",
+    "criteria": {
+      "states": [
+        "WA"
+      ],
+      "services": null,
+      "products": null,
+      "vehicles": null,
+      "breach_name": null,
+      "date_range": {
+        "after": "2012-12-01",
+        "before": "2018-12-31"
+      },
+      "qualifying_questions": []
+    }
+  },
+  {
+    "id": "mariner-finance-loans-tennessee-2026",
+    "title": "Mariner Finance Loans (Tennessee) Class Action Settlement",
+    "defendant": "Mariner Finance Loans (Tennessee)",
+    "description": "This settlement covers Tennessee residents who held a Mariner Finance loan which originated between January 1, 2018 and December 31, 2022 and had five or more add-on products included in the loan.",
+    "deadline": "2026-12-30",
+    "claim_url": "https://www.tennesseemarinerrestitution.com/",
+    "source_url": "https://www.classaction.org/settlements#mariner-finance-loans-tennessee",
+    "estimated_payout": "Varies",
+    "proof_required": null,
+    "type": "consumer",
+    "active": true,
+    "last_verified": "2026-12-20",
+    "criteria": {
+      "states": [
+        "TN"
+      ],
+      "services": null,
+      "products": null,
+      "vehicles": null,
+      "breach_name": null,
+      "date_range": {
+        "after": "2018-01-01",
+        "before": "2022-12-31"
+      },
       "qualifying_questions": []
     }
   }
